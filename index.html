@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Student Registration Form</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Student Registration Form</h1>
+
+<form onsubmit="return validateForm()">
+
+<label>Name of the student:</label><br>
+<input type="text" id="name"><br><br>
+
+<label>Email:</label><br>
+<input type="text" id="email"><br><br>
+
+<label>Age:</label><br>
+<input type="number" id="age"><br><br>
+
+<label>Gender:</label><br>
+
+<input type="radio" name="gender" value="male"> Male <br>
+<input type="radio" name="gender" value="female"> Female <br>
+<input type="radio" name="gender" value="other"> Other<br>
+
+<br>
+
+<label>Course</label><br>
+
+<select id="course">
+
+<option value="Select">Select course</option>
+<option value="BCA">BCA</option>
+<option value="Btech">Btech</option>
+<option value="BBA">BBA</option>
+
+</select>
+
+<br><br>
+
+<button type="submit">Submit</button>
+
+</form>
+
+<script src="script.js"></script>
+
+</body>
+</html>
